@@ -1,26 +1,15 @@
-# Pun-tionary 
+## Available Resources
+1. [Setting Up Python in Google Cloud](https://cloud.google.com/appengine/docs/standard/python/getting-started/python-standard-env)
+2. [SparkPost API Documentation](https://developers.sparkpost.com/api/index.html#header-api-examples)
 
-Enhance your pun skills with pun-tionary! Utilizes **Machine Learning** and **Natural Language Processing** to determine what pun you can make out of your friend's sentences to annoy them!
 
-## Technology Stack
+## What
+A service to enhance a users pun skills 
 
-1. Python/Flask: To serve our application
-2. React/React Native: Build for web and native! 
-3. Javascript (in the front end): Javascript > ...
-4. Axios: handle promise-friendly HTTP requests to our python/flask server
+## Who
+We are targetting users that would like to be punny and annoy their friends to whole new level
 
-## Prizes!
+## How
+We will be using an NLP framework to analyze a user's sentence and determine what pun would fit the context of the user's sentence. Our service will provide a REST endpoint for users to access puns.
 
-Some prizes we're trying to go for during this hackathon: 
 
-1. Best web app
-2. Best Use of Expo
-3. Best Domain Name from Domain.com
-4. Best Google Cloud Platform Hack
-5. Best Hack using mLab  
-
-### Authors
--  Mark Renzo Santiago
--  Cindy Hoang
--  CJ Simon
--  Peter Le
