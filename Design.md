@@ -24,4 +24,26 @@ HTTP | URI | Action
 - The python/flask application will **serve** our web page and act as a means of creating our RESTful Service. 
 - These endpoints will interact with the MongoDB database.
 
+How does the service flow?
+Input: User sentence
+Output: a new punny sentence derived from the Input
+
+From the Input, we will use **Google's NLP API** to analyze the text. We will be looking for two key things:
+1. Entities
+2. Part-of-Speech tags
+
+After analyzing the input text, our app will gather a list of possible puns associated with the keywords in the sentence. 
+
+A special algorithm will determine which of the puns better fits the context of the sentence. 
+
+#### An Example of the flow
+Input: "I just got back from the store and bought a can of red bull"
+
+Breaking down the sentence, we see that **can**, **red bull**, and **store** are entities in the sentence. 
+
+a list of puns that are indexed from these keywords is then filtered and given a score of how close they fit the context of the input sentence.
+
+The highest score will be returned.
+
+Output: 
 
