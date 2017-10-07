@@ -8,6 +8,7 @@ Enhance your pun skills with pun-tionary! Utilizes **Machine Learning** and **Na
 2. React/React Native: Build for web and native! 
 3. Javascript (in the front end): Javascript > ...
 4. Axios: handle promise-friendly HTTP requests to our python/flask server
+5. MongoDB/PyMongo
 
 ## Prizes!
 
