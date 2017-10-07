@@ -16,7 +16,7 @@ We will be using an NLP framework to analyze a user's sentence and determine wha
 
 HTTP | URI | Action
 --- | --- | ---
-**GET** | http://pun-tionary.com/api/v1/| Retrieves lines w/ associated stops and times
+**GET** | http://pun-tionary.com/api/v1/| Retrieves puns
 
 ## Integrating the services (at a lower level)
 - The python/flask application will **serve** our web page and act as a means of creating our RESTful Service. 
