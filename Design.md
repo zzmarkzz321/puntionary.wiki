@@ -1,6 +1,7 @@
 ## Available Resources
 1. [Setting Up Python in Google Cloud](https://cloud.google.com/appengine/docs/standard/python/getting-started/python-standard-env)
 2. [SparkPost API Documentation](https://developers.sparkpost.com/api/index.html#header-api-examples)
+3. [Azure Text Analysis](https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/)
 
 
 ## What
@@ -21,6 +22,5 @@ HTTP | URI | Action
 ## Integrating the services (at a lower level)
 - The python/flask application will **serve** our web page and act as a means of creating our RESTful Service. 
 - These endpoints will interact with the MongoDB database.
-
 
 
