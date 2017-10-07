@@ -12,4 +12,15 @@ We are targetting users that would like to be punny and annoy their friends to w
 ## How
 We will be using an NLP framework to analyze a user's sentence and determine what pun would fit the context of the user's sentence. Our service will provide a REST endpoint for users to access puns.
 
+## RESTful Design
+
+HTTP | URI | Action
+--- | --- | ---
+**GET** | http://pun-tionary.com/api/v1/| Retrieves lines w/ associated stops and times
+
+## Integrating the services (at a lower level)
+- The python/flask application will **serve** our web page and act as a means of creating our RESTful Service. 
+- These endpoints will interact with the MongoDB database.
+
+
 
