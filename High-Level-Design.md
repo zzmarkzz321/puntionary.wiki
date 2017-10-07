@@ -20,7 +20,7 @@ Some prizes we're trying to go for during this hackathon:
 5. Best Hack using mLab  
 
 ### Authors
-Mark Renzo Santiago
-Cindy Hoang
-CJ Simon
-Peter le
+- * Mark Renzo Santiago
+- * Cindy Hoang
+- * CJ Simon
+- * Peter Le
