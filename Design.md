@@ -47,3 +47,6 @@ The highest score will be returned.
 
 Output: 
 
+
+### Additional Features
+When adding a pun, we can analyze the input text and find the keywords (entities) in the sentence. 
